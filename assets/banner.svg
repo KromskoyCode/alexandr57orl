@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 280" width="1080" height="280" role="img" aria-labelledby="title">
+  <title id="title">KromskoyCode</title>
+  <defs>
+    <linearGradient id="sky" x2="0.95" y2="0.35">
+      <stop stop-color="#0d1026"/>
+      <stop offset=".55" stop-color="#23204d"/>
+      <stop offset="1" stop-color="#62418e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff9072"/>
+      <stop offset="1" stop-color="#ec588b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff5bb"/>
+      <stop offset="1" stop-color="#ff7786"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="280" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1080v280H0z"/>
+    <ellipse fill="url(#glow)" cx="850" cy="183" rx="304" ry="211"/>
+    <g fill="#fff3db">
+      <circle cx="85" cy="50" r="1"/><circle cx="322" cy="38" r="1.5"/>
+      <circle cx="488" cy="76" r="1"/><circle cx="705" cy="92" r="1.5"/>
+      <circle cx="792" cy="32" r="1"/><circle cx="1020" cy="76" r="1.5"/>
+      <path d="M624 41l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm328-6 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+    </g>
+    <circle cx="850" cy="152" r="90" fill="url(#sun)"/>
+    <path fill="#9e5189" d="M540 248l127-74 36 4 59-42 32 19 24-4 74 42 79-72 38 7 71-36v188H540z"/>
+    <path fill="#573771" d="M420 280l170-65 82-14 56-29 31 16 26-4 82 32 102-61 36 6 75-44v163z"/>
+    <path fill="#2c2255" d="M220 280l221-41 54 4 152-43 64 27 41-6 78 21 117-53 34 3 99-46v134z"/>
+    <path fill="#100f29" d="M0 226l102 14 67-6 173 30 180-15 80 7 102-17 116 24 110-24 150-47v88H0z"/>
+    <text x="58" y="165" fill="#fff9f5" font-family="Arial, sans-serif" font-weight="700" font-size="78" letter-spacing="-3">Kromskoy<tspan fill="#ffb497">Code</tspan></text>
+  </g>
+</svg>
